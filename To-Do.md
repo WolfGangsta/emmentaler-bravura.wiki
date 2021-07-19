@@ -1,0 +1,32 @@
+Meta
+- [ ] Bring back rejected glyph mappings
+  - [ ] Make "contentious" status orange or something
+  - [ ] Add new "rejected" status; make red
+- [ ] Put links to relevant conversations in notes
+
+Categories
+- [X] Clef glyphs	  	
+- [X] Time Signature glyphs	  	
+- [X] Number glyphs	  	
+- [X] Accidental glyphs	  	
+- [X] Default Notehead glyphs	  	
+- [X] Special Notehead glyphs	  	
+- [X] Shape-note Notehead glyphs	  	
+- [ ] Rest glyphs	  	
+- [ ] Flag glyphs	  	
+- [ ] Dot glyphs	  	
+- [ ] Dynamic glyphs	  	
+- [ ] Script glyphs	  	
+- [ ] Arrowhead glyphs	  	
+- [ ] Bracket-tip glyphs	  	
+- [ ] Pedal glyphs	  	
+- [ ] Accordion glyphs	  	
+- [ ] Tie glyphs	  	
+- [ ] Vaticana glyphs	  	
+- [ ] Medicaea glyphs	  	
+- [ ] Hufnagel glyphs	  	
+- [ ] Mensural glyphs	  	
+- [ ] Neomensural glyphs	  	
+- [ ] Petrucci glyphs	  	
+- [ ] Solesmes glyphs	  	
+- [ ] Kievan Notation glyphs
