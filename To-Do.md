@@ -1,8 +1,7 @@
 Meta
-- [ ] Bring back rejected glyph mappings
-  - [ ] Make "contentious" status orange or something
-  - [ ] Add new "rejected" status; make red
-- [ ] Put links to relevant conversations in notes
+- [X] Bring back rejected glyph mappings
+  - [X] Add new "rejected" status; make gray
+- [X] Put links to relevant conversations in notes
 
 Categories
 - [X] Clef glyphs	  	
