@@ -11,10 +11,10 @@ Categories
 - [X] Default Notehead glyphs	  	
 - [X] Special Notehead glyphs	  	
 - [X] Shape-note Notehead glyphs	  	
-- [ ] Rest glyphs	  	
-- [ ] Flag glyphs	  	
-- [ ] Dot glyphs	  	
-- [ ] Dynamic glyphs	  	
+- [X] Rest glyphs	  	
+- [X] Flag glyphs	  	
+- [X] Dot glyphs	  	
+- [X] Dynamic glyphs	  	
 - [ ] Script glyphs	  	
 - [ ] Arrowhead glyphs	  	
 - [ ] Bracket-tip glyphs	  	
@@ -29,3 +29,11 @@ Categories
 - [ ] Petrucci glyphs	  	
 - [ ] Solesmes glyphs	  	
 - [ ] Kievan Notation glyphs
+
+Afterwards
+- [ ] Add clefs.change_combining
+- [ ] Retire noteheads.xM2
+- [ ] Retire shape note whole/half distinction
+
+For the benefit of other SMuFL programs
+- [ ] Create small numeral set
