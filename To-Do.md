@@ -15,7 +15,7 @@ Categories
 - [X] Flag glyphs	  	
 - [X] Dot glyphs	  	
 - [X] Dynamic glyphs	  	
-- [ ] Script glyphs	  	
+- [X] Script glyphs	  	
 - [ ] Arrowhead glyphs	  	
 - [ ] Bracket-tip glyphs	  	
 - [ ] Pedal glyphs	  	
@@ -37,3 +37,4 @@ Afterwards
 
 For the benefit of other SMuFL programs
 - [ ] Create small numeral set
+- [ ] Create set of combining strokes for trills & mordents
