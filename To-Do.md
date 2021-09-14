@@ -34,6 +34,7 @@ Afterwards
 - [ ] Add clefs.change_combining
 - [ ] Retire noteheads.xM2
 - [ ] Retire shape note whole/half distinction
+- [ ] Investigate/remove old scripts.trillelement
 
 For the benefit of other SMuFL programs
 - [ ] Create small numeral set
