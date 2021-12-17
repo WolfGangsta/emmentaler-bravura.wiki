@@ -16,14 +16,14 @@ Categories
 - [X] Dot glyphs	  	
 - [X] Dynamic glyphs	  	
 - [X] Script glyphs	  	
-- [ ] Arrowhead glyphs	  	
-- [ ] Bracket-tip glyphs	  	
-- [ ] Pedal glyphs	  	
-- [ ] Accordion glyphs	  	
-- [ ] Tie glyphs	  	
-- [ ] Vaticana glyphs	  	
-- [ ] Medicaea glyphs	  	
-- [ ] Hufnagel glyphs	  	
+- [X] Arrowhead glyphs	  	
+- [X] Bracket-tip glyphs	  	
+- [X] Pedal glyphs	  	
+- [X] Accordion glyphs	  	
+- [X] Tie glyphs	  	
+- [X] Vaticana glyphs	  	
+- [X] Medicaea glyphs	  	
+- [X] Hufnagel glyphs	  	
 - [ ] Mensural glyphs	  	
 - [ ] Neomensural glyphs	  	
 - [ ] Petrucci glyphs	  	
@@ -31,11 +31,14 @@ Categories
 - [ ] Kievan Notation glyphs
 
 Afterwards
-- [ ] Add clefs.change_combining
-- [ ] Retire noteheads.xM2
-- [ ] Retire shape note whole/half distinction
-- [ ] Investigate/remove old scripts.trillelement
+- [ ] Add `clefs.change_combining`
+- [ ] Retire longa noteheads
+- [ ] Remove shape note whole/half distinction
+- [ ] Investigate/remove `scripts.trillelement`
+- [ ] Remove `scripts.augmentum`
 
 For the benefit of other SMuFL programs
 - [ ] Create small numeral set
 - [ ] Create set of combining strokes for trills & mordents
+- [ ] Create Vaticana virga glyphs
+  - [ ] Make `chantPunctumVirga(Reversed)[Medicaea/Hufnagel]` alternates of Vaticana virgae
