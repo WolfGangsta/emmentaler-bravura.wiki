@@ -4,41 +4,51 @@ Meta
 - [X] Put links to relevant conversations in notes
 
 Categories
-- [X] Clef glyphs	  	
-- [X] Time Signature glyphs	  	
-- [X] Number glyphs	  	
-- [X] Accidental glyphs	  	
-- [X] Default Notehead glyphs	  	
-- [X] Special Notehead glyphs	  	
-- [X] Shape-note Notehead glyphs	  	
-- [X] Rest glyphs	  	
-- [X] Flag glyphs	  	
-- [X] Dot glyphs	  	
+- [X] Clef glyphs
+  - [ ] Create a glyph for `clefChangeCombining`
+- [X] Time Signature glyphs
+- [X] Number glyphs
+  - [ ] Extra: Create small numeral set
+- [X] Accidental glyphs
+- [X] Default Notehead glyphs
+  - [ ] Retire Longa noteheads
+- [X] Special Notehead glyphs
+- [X] Shape-note Notehead glyphs
+  - [ ] Remove shape note whole/half distinction
+- [X] Rest glyphs
+- [X] Flag glyphs
+- [X] Dot glyphs
 - [X] Dynamic glyphs	  	
-- [X] Script glyphs	  	
+- [X] Script glyphs
+  - [ ] Reconcile arpeggio glyphs
+  - [ ] Investigate/remove `scripts.trillelement`
+  - [ ] Extra: Create set of combining strokes for trills & mordents
+  - [ ] Figure out what to do about `scripts.pralldown`
+  - [ ] Remove `scripts.augmentum`
 - [X] Arrowhead glyphs	  	
 - [X] Bracket-tip glyphs	  	
-- [X] Pedal glyphs	  	
-- [X] Accordion glyphs	  	
-- [X] Tie glyphs	  	
-- [X] Vaticana glyphs	  	
-- [X] Medicaea glyphs	  	
-- [X] Hufnagel glyphs	  	
+- [X] Pedal glyphs
+  - [ ] Extra: Create a glyph for `keyboardPedalPed` (The "Ped" symbol with a dot at the end)
+- [X] Accordion glyphs	  
+  - [ ] Find out more about `accordion.oldEE`	
+- [X] Tie glyphs
+- [X] Vaticana glyphs
+  - [ ] Extra: Create Vaticana virga glyphs
+    - [ ] Extra: Make `chantPunctumVirga(Reversed)[Medicaea/Hufnagel]` alternates of Vaticana virgae
+- [X] Medicaea glyphs	  
+  - [ ] Decide on names for the virgae	
+- [X] Hufnagel glyphs
 - [ ] Mensural glyphs	  	
-- [ ] Neomensural glyphs	  	
+- [ ] Neomensural glyphs
 - [ ] Petrucci glyphs	  	
 - [ ] Solesmes glyphs	  	
 - [ ] Kievan Notation glyphs
 
-Afterwards
-- [ ] Add `clefs.change_combining`
-- [ ] Retire longa noteheads
-- [ ] Remove shape note whole/half distinction
-- [ ] Investigate/remove `scripts.trillelement`
-- [ ] Remove `scripts.augmentum`
-
-For the benefit of other SMuFL programs
-- [ ] Create small numeral set
-- [ ] Create set of combining strokes for trills & mordents
-- [ ] Create Vaticana virga glyphs
-  - [ ] Make `chantPunctumVirga(Reversed)[Medicaea/Hufnagel]` alternates of Vaticana virgae
+Afterward
+- [ ] Map Emmentaler glyphs to SMuFL codepoints (shouldn't break anything)
+- [ ] Give Emmentaler a SMuFL metadata file
+- [ ] Make LP recognize when a font is SMuFL and fetch its glyphs accordingly
+- [ ] Give LP capability to use SMuFL metrics properly (In the process, convert Emmentaler metrics and fill out the metadata file)
+- [ ] At this point Bravura should be a drop-in replacement for basic notation (fingers crossed); create the infrastructure and commands to do this easily.
+- [ ] Full Bravura/SMuFL support will require further incremental tweaking, SMuFL category by SMuFL category.
+- [ ] Extra: create Emmentaler-text font variant
