@@ -11,7 +11,7 @@ Categories
   - [ ] Extra: Create small numeral set
 - [X] Accidental glyphs
 - [X] Default Notehead glyphs
-  - [ ] Retire Longa noteheads
+  - [ ] Retire Longa noteheads?
 - [X] Special Notehead glyphs
 - [X] Shape-note Notehead glyphs
   - [ ] Remove shape note whole/half distinction
