@@ -52,3 +52,4 @@ Afterward
 - [ ] At this point Bravura should be a drop-in replacement for basic notation (fingers crossed); create the infrastructure and commands to do this easily.
 - [ ] Full Bravura/SMuFL support will require further incremental tweaking, SMuFL category by SMuFL category.
 - [ ] Extra: create Emmentaler-text font variant
+- [ ] Extra: update Emmentaler documentation to include short descriptors for every glyph (and maybe the SMuFL codepoints/names too!)
