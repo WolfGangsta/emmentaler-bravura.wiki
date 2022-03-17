@@ -1,55 +1,38 @@
-Meta
-- [X] Bring back rejected glyph mappings
-  - [X] Add new "rejected" status; make gray
-- [X] Put links to relevant conversations in notes
+# SMuFL-in-LilyPond Roadmap
 
-Categories
-- [X] Clef glyphs
-  - [ ] Create a glyph for `clefChangeCombining`
-- [X] Time Signature glyphs
-- [X] Number glyphs
-  - [ ] Extra: Create small numeral set
-- [X] Accidental glyphs
-- [X] Default Notehead glyphs
-  - [ ] Retire Longa noteheads?
-- [X] Special Notehead glyphs
-- [X] Shape-note Notehead glyphs
-  - [ ] Remove shape note whole/half distinction
-- [X] Rest glyphs
-- [X] Flag glyphs
-- [X] Dot glyphs
-- [X] Dynamic glyphs	  	
-- [X] Script glyphs
-  - [ ] Reconcile arpeggio glyphs
-  - [ ] Investigate/remove `scripts.trillelement`
-  - [ ] Extra: Create set of combining strokes for trills & mordents
-  - [ ] Figure out what to do about `scripts.pralldown`
-  - [ ] Remove `scripts.augmentum`
-- [X] Arrowhead glyphs	  	
-- [X] Bracket-tip glyphs	  	
-- [X] Pedal glyphs
-  - [ ] Extra: Create a glyph for `keyboardPedalPed` (The "Ped" symbol with a dot at the end)
-- [X] Accordion glyphs	  
-  - [ ] Find out more about `accordion.oldEE`	
-- [X] Tie glyphs
-- [X] Vaticana glyphs
-  - [ ] Extra: Create Vaticana virga glyphs
-    - [ ] Extra: Make `chantPunctumVirga(Reversed)[Medicaea/Hufnagel]` alternates of Vaticana virgae
-- [X] Medicaea glyphs	  
-  - [ ] Decide on names for the virgae	
-- [X] Hufnagel glyphs
-- [ ] Mensural glyphs	  	
-- [ ] Neomensural glyphs
-- [ ] Petrucci glyphs	  	
-- [ ] Solesmes glyphs	  	
-- [ ] Kievan Notation glyphs
+## Proposed deletions
 
-Afterward
+- [ ] Remove Shape-note `noteheads.s1`... glyphs
+- [ ] Remove `scripts.trillelement` and `scripts.augmentum`
+
+
+## High-priority tasks
+
+- [ ] Create a glyph for `clefChangeCombining`
+- [ ] Finalize mapping for Shape-note noteheads
+- [ ] Reconcile arpeggio glyphs
+- [ ] Figure out what to do about `scripts.pralldown`
+- [ ] Get feedback on Vaticana, Mensural, Neomensural, Petrucci, Solesmes, and Kievan categories
+
+
+## Next Steps
+
 - [ ] Map Emmentaler glyphs to SMuFL codepoints (shouldn't break anything)
 - [ ] Give Emmentaler a SMuFL metadata file
 - [ ] Make LP recognize when a font is SMuFL and fetch its glyphs accordingly
-- [ ] Give LP capability to use SMuFL metrics properly (In the process, convert Emmentaler metrics and fill out the metadata file)
+- [ ] Populate SMuFL metadata file with proper metrics
+- [ ] Give LP capability to use SMuFL metrics properly
 - [ ] At this point Bravura should be a drop-in replacement for basic notation (fingers crossed); create the infrastructure and commands to do this easily.
+- [ ] Create Emmentaler-text font variant
 - [ ] Full Bravura/SMuFL support will require further incremental tweaking, SMuFL category by SMuFL category.
-- [ ] Extra: create Emmentaler-text font variant
-- [ ] Extra: update Emmentaler documentation to include short descriptors for every glyph (and maybe the SMuFL codepoints/names too!)
+
+
+## Extra tasks
+
+- [ ] Extra: Create small numeral set
+- [ ] Extra: Retire Longa noteheads?
+- [ ] Extra: Create set of combining strokes for trills & mordents
+- [ ] Extra: Create an Emmentaler glyph for `keyboardPedalPed` (The "Ped" symbol with a dot at the end)
+- [ ] Extra: Find out more about `accordion.oldEE`
+- [ ] Extra: Improve LilyPond's chant support
+- [ ] Extra: update Emmentaler docs to include short descriptors for every glyph (and maybe the SMuFL codepoints/names too!)
