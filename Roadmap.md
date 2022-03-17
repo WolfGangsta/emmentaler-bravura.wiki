@@ -1,5 +1,3 @@
-# SMuFL-in-LilyPond Roadmap
-
 ## Proposed deletions
 
 - [ ] Remove Shape-note `noteheads.s1`... glyphs
