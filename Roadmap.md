@@ -6,7 +6,7 @@
 
 ## High-priority tasks
 
-- [ ] Create a glyph for `clefChangeCombining`
+- [ ] ~~Create a glyph for `clefChangeCombining`~~
 - [ ] Finalize mapping for Shape-note noteheads
 - [ ] Reconcile arpeggio glyphs
 - [ ] Figure out what to do about `scripts.pralldown`
