@@ -1,7 +1,7 @@
 ## Proposed deletions
 
 - [ ] Remove Shape-note `noteheads.s1`... glyphs
-- [ ] Remove `scripts.trillelement` and `scripts.augmentum`
+- [x] Remove `scripts.trillelement` and `scripts.augmentum`
 
 
 ## High-priority tasks
